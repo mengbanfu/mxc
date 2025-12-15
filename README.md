@@ -1,1 +1,1 @@
-# mxc
+print("hello world!")
